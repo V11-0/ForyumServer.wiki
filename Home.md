@@ -11,7 +11,7 @@ Aqui vou tentar abordar os aspectos técnicos de cada uma dessas aplicações co
 
 Por último alguns pontos importantes
 * Todo o conteúdo aqui está em constante desenvolvimento, é provavel que as páginas estejam incompletas ou até mesmo não tenha quase nenhuma página.
-* Posso explicar brevemente alguns conceitos e vou deixar algum link de referência. Muito desses conteúdos são apenas em inglês, e caso não sabia muito inglês você pode usar um tradutor ou algo do tipo.
+* Posso explicar brevemente alguns conceitos e vou deixar algum link de referência. Muitos desses conteúdos estão disponíveis apenas em inglês, e caso não entenda muito, você pode usar um tradutor ou algo do tipo.
 Fica aqui um conselho, no desenvolvimento de software e em T.I em geral, o inglês é muito importante, já que a maioria de sites, tecnologias e tudo mais só estão disponíveis nesse idioma. Caso queria ingressar nessa área, ou mesmo que você já esteja nela, é importante saber se virar com esse idioma.
 
 Espero que esse material possa colaborar com seus conhecimentos. Obrigado!
