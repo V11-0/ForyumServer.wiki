@@ -5,7 +5,7 @@ e a outra é o Front-End, feito em Vue. O que isso significa?
 
 Um Software pode ser composto por várias camadas, e nisso temos a divisão por esses termos
 
-O **Back-End** é a parte do software que fica "por trás", onde o usuário não vê. ele é a parte responsável
+O **Back-End** é a parte do software que fica "por trás", onde o usuário não vê. Ele é a parte responsável
 por processar os dados do nosso Software, e executar suas ações.
 
 O **Front-End** pode ser definido como a parte do Software com que o usuário interaje, uma página web, um aplicativo. Com as ações do usuário no Front-End, ela conversa com o Back-End que faz a tarefa especificada.
@@ -60,7 +60,7 @@ Uma Requisição HTTP foi feita para a URL `http://localhost:5139/api/User`
 
 Além da URL, o protocolo HTTP possui o que chamamos de métodos. Toda requisição HTTP possui um método e uma URL. Baseado nisso nossa aplicação pode distinguir qual ação executar. Nesse caso, enviamos uma requisição `POST` para a URL `http://localhost:5139/api/User`.
 
-Além disso, uma requisição HTTP pode ter um corpo, ou _body_, isso nada mais é do que um dado ou conjunto de dados, geralemente em formato JSON.
+Além disso, uma requisição HTTP pode ter um corpo, ou _body_, isso nada mais é do que um dado ou conjunto de dados, geralmente em formato JSON.
 
 No caso do nosso exemplo eu estou enviando um objeto que vai realizar o cadastro de um usuário no sistema, ele possui os campos
 `username`, `email`, `password` e `country`.
